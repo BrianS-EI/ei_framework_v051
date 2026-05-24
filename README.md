@@ -103,7 +103,7 @@ ei_framework_v051/
 ├── ROADMAP.md              — version table and next milestone deliverables
 ├── __init__.py             — exposes EIFramework, EIConfig, HardWall, CORE_MOTIVATION, MOTIVATION_WEIGHTS
 ├── setup.py                — pip install -e . config
-├── requirements.txt        — torch, transformers, peft, trl, accelerate, bitsandbytes, datasets, unsloth
+├── requirements.md        — torch, transformers, peft, trl, accelerate, bitsandbytes, datasets, unsloth
 ├── trainer_wrapper.py      — core framework: CORE_MOTIVATION, MOTIVATION_WEIGHTS, EIConfig, HardWall, ScalarHeads, EIFramework
 ├── data/
 │   ├── ei_starter_dataset.json       — 5 examples, Tier 1 unit test data only
